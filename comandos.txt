@@ -1,0 +1,10 @@
+git init
+git add .
+git commit -m "feat: estructura inicial de infraestructura con terraform"
+
+
+crear el proyecto en git hub
+
+git remote add origin https://github.com/ginger340-dev/weather-api.git
+git branch -M main
+git push -u origin main

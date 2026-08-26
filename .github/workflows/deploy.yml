@@ -9,7 +9,7 @@ on:
 env:
   ACR_NAME: 'acrcatalogdev12345'              # Tu nombre de ACR
   CONTAINER_APP_NAME: 'ca-weather-dev'
-  RESOURCE_GROUP: 'rg-catalog-dev'
+  RESOURCE_GROUP: 'readit-app-rg'
   IMAGE_NAME: 'weather-api'
 
 jobs:
