@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 env:
-  ACR_NAME: 'acrcatalogdev12345'              # Tu nombre de ACR
+  ACR_NAME: 'acrcatalogdev12345'              # Tu nombre de A
   CONTAINER_APP_NAME: 'ca-weather-dev'
   RESOURCE_GROUP: 'readit-app-rg'
   IMAGE_NAME: 'weather-api'
