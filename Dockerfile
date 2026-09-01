@@ -12,7 +12,7 @@ RUN npm install --production
 COPY . .
 
 # 5. Exponer el puerto de la app (ajustar si usa otro puerto, ej: 3000, 8080)
-EXPOSE 3000
+EXPOSE 8080
 
 # 6. Comando para iniciar la aplicación
 CMD ["npm", "start"]
